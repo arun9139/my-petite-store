@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <style>
+        .grid img {
+            width: 25%;
+            height: 480px;
+            padding-left: 1%;
+            padding-top: 1%;
+        }
+
+        .style {
+            margin-top: -75%;
+            margin-left: 55%;
+            font-size: x-large;
+
+        }
+
+        .size-group input[type="radio"] {
+            display: none;
+        }
+
+        .size-btn {
+            display: inline-block;
+            padding: 8px 14px;
+            margin-right: 6px;
+            border: 1px solid #000;
+            cursor: pointer;
+            background: white;
+        }
+
+        .size-group input[type="radio"]:checked+.size-btn {
+            background: black;
+            color: white;
+        }
+
+        .text {
+            padding-top: 3%;
+        }
+
+        .auto-dropdown summary {
+            cursor: pointer;
+            padding: 12px 16px;
+            background: #000000;
+            color: #fff;
+            font-weight: 600;
+            border-radius: 6px;
+            list-style: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .auto-dropdown summary::after {
+            content: "▼";
+            margin-left: auto;
+            transition: transform 0.3s ease;
+        }
+
+        .auto-dropdown[open] summary::after {
+            transform: rotate(180deg);
+        }
+
+        .auto-dropdown p {
+            margin: 10px 0;
+            padding-left: 10px;
+        }
+
+        .gridsize {
+            display: grid;
+            grid-template-columns: auto auto auto auto auto auto;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-uppercase" href="#">
+                🛍 My Petite Store
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="womens.html">Women</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="men.html">Men</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kids</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-warning fw-semibold" href="#">Offers</a>
+                    </li>
+                </ul>
+                <form class="d-flex me-3">
+                    <input class="form-control me-2" type="search" placeholder="Search products">
+                    <button class="btn btn-outline-light" type="submit">
+                        <i class="fa fa-search"></i>
+                    </button>
+                </form>
+                <a href="login.html" class="btn btn-warning position-relative" style="margin-right: 10px;">
+                <i class="fa-slab-press fa-regular fa-user"></i>
+                <a href="cart.html" class="btn btn-warning position-relative">
+                    <i class="fa fa-shopping-cart"></i>
+                    <span id="cart-count"
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                        0
+                    </span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <p>Home / Dresses For Women / Pink Printed Silk...</p>
+    <div class="body">
+        <div class="grid">
+            <img src="img/sarees 19.avif" alt="">
+            <img src="img/sarees 20.avif" alt="">
+
+        </div>
+        <div class="grid">
+            <img src="img/sarees 21.avif" alt="">
+        </div>
+        <div class="style">
+            <b>women solid with bordered saree</b><br>
+            <del style="font-size: small; color: black;">Rs:-1,800.00</del>
+            <b>Rs:-799.00</b>
+            <a href="" style="color: green; text-decoration: none; font-size: large;">
+                (65% off)
+            </a><br>
+            <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                *inclusive of all taxes
+            </a>
+            <hr>
+            <p>SIZE</p>
+
+            <div class="size-group">
+                <input type="radio" name="size" id="s">
+                <label for="s" class="size-btn">S</label>
+
+                <input type="radio" name="size" id="l">
+                <label for="l" class="size-btn">L</label>
+
+                <input type="radio" name="size" id="xl">
+                <label for="xl" class="size-btn">XL</label>
+
+                <input type="radio" name="size" id="xxl">
+                <label for="xxl" class="size-btn">XXL</label>
+            </div><br>
+            <button style="width: 100%;">add to cart</button><br><br>
+            <button style="width: 100%; background-color: blue; color: aliceblue;">buy it now </button>
+            <div class="text">
+                <i class="fa-solid fa-truck-fast fa-bounce"></i> Express Shipping <br>
+                <i class="fa-solid fa-folder fa-beat-fade"></i> Cash on Delivery Available<br>
+                <i class="fa-solid fa-business-time fa-beat-fade"></i> Easy 7 Days Return Policy
+            </div>
+            <hr>
+            <p>size chart</p>
+            <div class="gridsize">
+                <p>standard size</p>
+                <p>S</p>
+                <p>L</p>
+                <p>M</p>
+                <p>XL</p>
+                <p>2XL</p>
+                <B>brand size</B>
+                <B>S</B>
+                <B>L</B>
+                <B>M</B>
+                <B>XL</B>
+                <B>2XL</B>
+                <b>bust (in)</b>
+                <b>36</b>
+                <b>38</b>
+                <b>40</b>
+                <b>42</b>
+                <b>44</b>
+            </div><br>
+            <details class="auto-dropdown">
+                <summary>
+                    <i class="fa-solid fa-box-archive fa-beat-fade"></i>
+                    Shopping
+                </summary>
+
+                <p>🚚 We offer free shipping all over India.</p>
+                <p>💰 Get additional ₹25 off for prepaid shipping options.</p>
+                <p>📦 Orders are dispatched within 48 working hours. Delivery takes up to 7 working days.</p>
+                <p>
+                    📧 Need help? Contact us at <br>
+                    support@berrylush.com <br>
+                    (9 AM – 6 PM, Monday to Friday)
+                </p>
+            </details><br>
+            <details class="auto-dropdown">
+                <summary>
+                    <i class="fa-solid fa-code-compare fa-beat-fade"></i>
+                    return
+                </summary>
+                <h1>How to return/exchange an item or order?</h1>
+                <p>To request a return or exchange, kindly reach out to our support team:</p>
+                <p>Email: support@berrylush.com (9 AM TO 6 PM, Monday to Friday)</p>
+                <p>(10 AM to 5 PM, Monday to Friday)</p>
+                <h1>What is the return/exchange validity?</h1>
+                <p>Products can be returned/exchanged within 30 days from the date of delivery. Requests made after 30
+                    days
+                    will not be accommodated.</p>
+                <h1>Can I raise multiple return/exchange requests of one order within 30 days?</h1>
+                <p>No, return and exchange will be processed at the order level, not on a product-by-product basis. We
+                    no
+                    longer accommodate requests for return and exchange on a product-by-product basis.</p>
+                <h1>What is the return/exchange policy for perfumes and swimwear?</h1>
+                <p>Due to the personal nature of Perfumes and Swimwear, returns or exchanges for these categories are
+                    not
+                    accepted.</p>
+                <h1>What is the product exchange policy?</h1>
+                <p>Currently, we do not have a product exchange policy in place. However, you may exchange the same item
+                    for
+                    a different size.</p>
+                <h1>What if I receive the wrong Item, missing product or defective piece?</h1>
+                <p> If you receive an item that is wrong, missing, or defective, please initiate a complaint within 48
+                    hours
+                    of receiving your delivery. Complaints made after 48 hours will not be entertained.</p>
+                <h1>DOs & DON'Ts during pickup:</h1>
+                <p>1) Ensure the original product tag and packing are intact when sending the product back.</p>
+                <p>2)The following products are not eligible for return and exchange:</p>
+                <p>-Any product returned without all original tags included with the product at the -time of delivery.
+                </p>
+                <p>-Any item that has been worn or washed.</p>
+                <p>-Any product not from Berrylush.</p>
+                <h1>Why is the pickup service unavailable?</h1>
+                <p>At times, certain PIN codes may not be serviceable for pickup. In such instances, please self-ship
+                    the
+                    items to the address below. We will refund ₹100 in the form of a coupon code.
+                    Head Office Address:
+                    Berrylush Designs Private Limited
+                    B113, Sector 67, Noida, U.P., 201301, India</p>
+                <h1>What are the refund options?</h1>
+                <p>1) Refunds for PREPAID orders will be processed back to the original source account.
+                    2) For Cash on Delivery orders, we offer the following refund options:
+                    -Bank transfer
+                    -UPI ID
+                    -Coupon Code
+                    -Points</p>
+                <h1>How soon will I receive the refund?</h1>
+                <p>It takes 15 days for the product/order to reach our warehouse from the date of the pickup.
+                    Refunds will be initiated within 48 working hours of receiving the courier in our warehouse after a
+                    quality check.
+                </p>
+                <p>-Credited to your bank account/UPI/source account within 5-7 working days after initiation.</p>
+                <p>-Coupon codes will be shared within 48 working hours of receiving the item(s) in our warehouse.</p>
+                <p>-Points will be issued within 24 working hours of the pickup.</p>
+                <h1>BOGO Sale return and exchange available?</h1>
+                <p>Please note, items purchased under our buy one, get one (BOGO) sale offer are non-returnable and
+                    non-exchangeable.</p>
+            </details>
+        </div>
+
+    </div>
+</body>
+
+</html>

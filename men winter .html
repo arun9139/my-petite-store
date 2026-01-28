@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <style>
+        .flex {
+            display: flex;
+        }
+
+        .flex img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50px;
+            padding: 4px 4px;
+        }
+
+        .flex h6 {
+            padding: 4px 4px;
+            font-size: large;
+            margin-top: -9px;
+        }
+
+        .flex img:hover {
+            transform: scale(1.05);
+            transition: ease 0.3s;
+        }
+
+        .the {
+            width: 50%;
+            height: 50%;
+            margin-left: 300px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: auto auto auto auto;
+            padding: 0% 3%;
+            margin-top: 2%;
+        }
+
+        .img-hover-box {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .img-hover-box img {
+            width: 100%;
+            display: block;
+        }
+
+        .img-hover {
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transition: opacity 0.3s ease-in-out;
+        }
+
+        .img-hover-box:hover .img-hover {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-secondary sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-uppercase" href="#">
+                🛍 My Petite Store
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="womens.html">Women</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="men.html">Men</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Kids</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-warning fw-semibold" href="#">Offers</a>
+                    </li>
+                </ul>
+                <form class="d-flex me-3">
+                    <input class="form-control me-2" type="search" placeholder="Search products">
+                    <button class="btn btn-outline-light" type="submit">
+                        <i class="fa fa-search"></i>
+                    </button>
+                </form>
+                <a href="cart.html" class="btn btn-warning position-relative">
+                    <i class="fa fa-shopping-cart"></i>
+                    <span id="cart-count"
+                        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                        0
+                    </span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <br>
+    <div class="flex">
+        <a href=""><img src="img/my petite store.png" alt=" " style="margin-left: 70px;"></a>
+        <a href=""><img src="img/men winter.avif" alt=""></a>
+        <img src="img/men jackets.avif" alt="">
+        <a href=""><img src="img/men sweatsdress.avif" alt=""></a>
+        <a href=""><img src="img/men jeans.avif" alt=""></a>
+        <img src="img/men tshirt.avif" alt="">
+        <img src="img/men shirts.avif" alt="">
+        <img src="img/men trousers.avif" alt="">
+        <img src="img/men ethnic sets.avif" alt="">
+        <img src="img/men sneakers.avif" alt="">
+        
+
+    </div>
+    <div class="flex">
+        <h6 style="margin-left: 80px;">my feed</h6>
+        <h6 style="margin-left: 30px;">winter</h6>
+        <h6 style="margin-left: 40px;">jackets</h6>
+        <h6 style="margin-left: 25px;">sweatshirts</h6>
+        <h6 style="margin-left: 25px;">jeans</h6>
+        <h6 style="margin-left: 50px;">tshirt</h6>
+        <h6 style="margin-left: 45px;">shirts</h6>
+        <h6 style="margin-left: 40px;">trousers</h6>
+        <h6 style="margin-left: 20px;">ethnic sets</h6>
+        <h6 style="margin-left: 15px;">footwear</h6>
+        
+    </div>
+    <hr style="margin-top: -5px;">
+    <div class="grid">
+        <div style="width:300px; padding-right: 2%;"><a href="men winter 1.html" style="text-decoration: none;">
+                <div class="img-hover-box">
+                    <img class=" img-main" src="img/men winter 1.avif" alt="" style="height: 410px;">
+                    <img class=" img-hover" src="img/men winter 2.avif" alt="" style="height: 410px;">
+                </div>
+
+                <div style="padding: 0% 2%;">
+                    <b class="card-text" style="color: black;">
+                        men color block hooded casual jacket
+                    </b>
+                    <p>
+                        <center><button style="background-color: green; padding-top: -50%;">5.0|5.0</button>
+                        </center>
+                        <del style="font-size: small; color: black;">Rs:-1,800.00</del>
+                        <b>Rs:-1,499.00</b>
+                        <a href="" style="color: green; text-decoration: none; font-size: large;">
+                            (15% off)
+                        </a>
+                        <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                            *inclusive of all taxes
+                        </a>
+                    </p>
+                </div>
+            </a>
+        </div>
+        <div style="width:300px; padding-right: 2%;"><a href="men winter 2.html" style="text-decoration: none;">
+                <div class="img-hover-box">
+                    <img class=" img-main" src="img/men winter 6.avif" alt="" style="height: 410px;">
+                    <img class=" img-hover" src="img/men winter 7.avif" alt="" style="height: 410px;">
+                </div>
+
+                <div style="padding: 0% 2%;">
+                    <b class="card-text" style="color: black;">
+                       men solid long sleeve casual jacket
+                    </b>
+                    <p>
+                        <center><button style="background-color: green; padding-top: -50%;">4.0|5.0</button>
+                        </center>
+                        <del style="font-size: small; color: black;">Rs:-1,200.00</del>
+                        <b>Rs:-399.00</b>
+                        <a href="" style="color: green; text-decoration: none; font-size: large;">
+                            (85% off)
+                        </a>
+                        <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                            *inclusive of all taxes
+                        </a>
+                    </p>
+                </div>
+            </a>
+        </div>
+        <div style="width:300px; padding-right: 2%;"><a href="men winter 3.html" style="text-decoration: none;">
+                <div class="img-hover-box">
+                    <img class=" img-main" src="img/men winter 11.avif" alt="" style="height: 410px;">
+                    <img class=" img-hover" src="img/men winter 12.avif" alt="" style="height: 410px;">
+                </div>
+
+                <div style="padding: 0% 2%;">
+                    <b class="card-text" style="color: black;">
+                      men beige solid velvet casual jacket
+                    </b>
+                    <p>
+                        <center><button style="background-color: green; padding-top: -50%;">4.3|5.0</button>
+                        </center>
+                        <del style="font-size: small; color: black;">Rs:-2,400.00</del>
+                        <b>Rs:-1,699.00</b>
+                        <a href="" style="color: green; text-decoration: none; font-size: large;">
+                            (35% off)
+                        </a>
+                        <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                            *inclusive of all taxes
+                        </a>
+                    </p>
+                </div>
+            </a>
+        </div>
+        <div style="width:300px; padding-right: 2%;"><a href="men winter 4.html" style="text-decoration: none;">
+                <div class="img-hover-box">
+                    <img class=" img-main" src="img/men winter 16.avif" alt="" style="height: 410px;">
+                    <img class=" img-hover" src="img/men winter 17.avif" alt="" style="height: 410px;">
+                </div>
+
+                <div style="padding: 0% 2%;">
+                    <b class="card-text" style="color: black;">
+                        men solid henley collar casual jacket
+                    </b>
+                    <p>
+                        <center><button style="background-color: green; padding-top: -50%;">3.2|5.0</button>
+                        </center>
+                        <del style="font-size: small; color: black;">Rs:-899.00</del>
+                        <b>Rs:-799.00</b>
+                        <a href="" style="color: green; text-decoration: none; font-size: large;">
+                            (5% off)
+                        </a>
+                        <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                            *inclusive of all taxes
+                        </a>
+                    </p>
+                </div>
+            </a>
+        </div>
+        <div style="width:300px; padding-right: 2%;"><a href="men winter 5.html" style="text-decoration: none;">
+                <div class="img-hover-box">
+                    <img class=" img-main" src="img/men winter 21.avif" alt="" style="height: 410px;">
+                    <img class=" img-hover" src="img/men winter 22.avif" alt="" style="height: 410px;">
+                </div>
+
+                <div style="padding: 0% 2%;">
+                    <b class="card-text" style="color: black;">
+                       men long sleeves color block casual jacket
+                    </b>
+                    <p>
+                        <center><button style="background-color: green; padding-top: -50%;">3.5|5.0</button>
+                        </center>
+                        <del style="font-size: small; color: black;">Rs:-1,190.00</del>
+                        <b>Rs:-799.00</b>
+                        <a href="" style="color: green; text-decoration: none; font-size: large;">
+                            (55% off)
+                        </a>
+                        <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                            *inclusive of all taxes
+                        </a>
+                    </p>
+                </div>
+            </a>
+        </div>
+         <div style="width:300px; padding-right: 2%;"><a href="men winter 6.html" style="text-decoration: none;">
+                <div class="img-hover-box">
+                    <img class=" img-main" src="img/men winter 26.avif" alt="" style="height: 410px;">
+                    <img class=" img-hover" src="img/men winter 28.avif" alt="" style="height: 410px;">
+                </div>
+
+                <div style="padding: 0% 2%;">
+                    <b class="card-text" style="color: black;">
+                     men solid long sleeve casual jacket
+                    </b>
+                    <p>
+                        <center><button style="background-color: green; padding-top: -50%;">4.5|5.0</button>
+                        </center>
+                        <del style="font-size: small; color: black;">Rs:-4,800.00</del>
+                        <b>Rs:-3,699.00</b>
+                        <a href="" style="color: green; text-decoration: none; font-size: large;">
+                            (25% off)
+                        </a>
+                        <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                            *inclusive of all taxes
+                        </a>
+                    </p>
+                </div>
+            </a>
+        </div>
+        <div style="width:300px; padding-right: 2%;"><a href="men winter 7.html" style="text-decoration: none;">
+                <div class="img-hover-box">
+                    <img class=" img-main" src="img/men winter 31.avif" alt="" style="height: 410px;">
+                    <img class=" img-hover" src="img/men winter 32.avif" alt="" style="height: 410px;">
+                </div>
+
+                <div style="padding: 0% 2%;">
+                    <b class="card-text" style="color: black;">
+                       mens casual jacket
+                    </b>
+                    <p>
+                        <center><button style="background-color: green; padding-top: -50%;">4.0|5.0</button>
+                        </center>
+                        <del style="font-size: small; color: black;">Rs:-4,200.00</del>
+                        <b>Rs:-1,999.00</b>
+                        <a href="" style="color: green; text-decoration: none; font-size: large;">
+                            (75% off)
+                        </a>
+                        <a href="" style="color: aqua; text-decoration: none; font-size: large;">
+                            *inclusive of all taxes
+                        </a>
+                    </p>
+                </div>
+            </a>
+        </div>
+
+
+
+
+    </div>
+    
+</body>
+
+</html>
